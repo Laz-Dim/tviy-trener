@@ -57,15 +57,18 @@ jobs:
           fi
 
       - name: Deploy current branch to Cloudflare Pages
-        if: ${{ secrets.CLOUDFLARE_API_TOKEN != '' && secrets.CLOUDFLARE_ACCOUNT_ID != '' }}
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: |
-          if [ "${{ github.ref_name }}" = "v2" ]; then
-            npx --yes wrangler pages deploy . --project-name tviy-trener-v2 --branch v2
+          if [ -n "$CLOUDFLARE_API_TOKEN" ] && [ -n "$CLOUDFLARE_ACCOUNT_ID" ]; then
+            if [ "${{ github.ref_name }}" = "v2" ]; then
+              npx --yes wrangler pages deploy . --project-name tviy-trener-v2 --branch v2
+            else
+              npx --yes wrangler pages deploy . --project-name tviy-trener --branch main
+            fi
           else
-            npx --yes wrangler pages deploy . --project-name tviy-trener --branch main
+            echo "CLOUDFLARE_API_TOKEN or CLOUDFLARE_ACCOUNT_ID secret is not set; skipping deploy."
           fi
 
       - name: Sync videos_data.json and blog_posts.json to v2 on schedule
