@@ -220,6 +220,7 @@ def generate_sitemap(posts):
     """Generate sitemap.xml."""
     urls = [
         {"loc": MAIN_DOMAIN, "changefreq": "weekly", "priority": "1.0"},
+        {"loc": f"{MAIN_DOMAIN}/faq.html", "changefreq": "monthly", "priority": "0.9"},
     ]
     
     for post in posts:
