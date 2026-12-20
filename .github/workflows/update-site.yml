@@ -5,8 +5,6 @@ on:
     branches:
       - main
       - v2
-    paths:
-      - 'blog_posts.json'
   schedule:
     - cron: '0 6 * * *'  # щоденно о 06:00 UTC
   workflow_dispatch:      # ручний запуск
