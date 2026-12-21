@@ -88,7 +88,7 @@ function renderVideos() {
     const videosToShow = filteredVideos.slice(start, end);
     
     if (currentVideoPage === 1) {
-        videosGrid.innerHTML = '';
+        videosGrid.replaceChildren();
     }
     
     videosToShow.forEach((video, index) => {
@@ -166,7 +166,7 @@ function renderBlogPosts(posts) {
         return;
     }
     
-    blogContainer.innerHTML = '';
+    blogContainer.replaceChildren();
     
     posts.forEach(post => {
         const card = createBlogCard(post);

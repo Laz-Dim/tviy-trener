@@ -15,7 +15,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
     
     <!-- Schema.org Person -->
     <script type="application/ld+json">
@@ -150,9 +150,9 @@
     <header>
         <nav>
             <a href="index.html" class="logo">ТВІЙ<span>ТРЕНЕР</span></a>
-            <div class="menu-toggle" id="mobile-menu">
-                <i class="fas fa-bars"></i>
-            </div>
+            <button type="button" class="menu-toggle" id="mobile-menu" aria-label="Відкрити меню">
+                <i class="fas fa-bars" aria-hidden="true"></i>
+            </button>
             <ul class="nav-list">
                 <li><a href="#about">Філософія</a></li>
                 <li><a href="#services">Послуги</a></li>
@@ -168,10 +168,16 @@
     <main>
         <section id="hero">
             <div class="hero-content">
-                <h1>ІЛЛЯ ПОЛІЩУК</h1>
-                <p class="subtitle">Сила, Дисципліна, Результат</p>
-                <p class="description">Персональний тренер у Львові з 20-річним досвідом. <br class="desktop-br">Ступінь магістра за спеціальністю фізична культура і спорт. <br class="desktop-br">Твоє тіло — це твоя відповідальність. <br class="desktop-br">Почни сьогодні.</p>
-                <a href="#registration" class="cta-button">Записатись на пробне тренування</a>
+                <div class="hero-inner">
+                    <p class="hero-meta">Львів · Левандівка · 20 років досвіду</p>
+                    <h1>Ілля Поліщук</h1>
+                    <p class="subtitle">Персональний тренер: силовий тренінг, гирі, бокс, функціонал та ЗФП</p>
+                    <p class="description">Ступінь магістра за спеціальністю «Фізична культура і спорт». Очні тренування в old school залі — без пафосу, з фокусом на техніку, силу та результат.</p>
+                    <div class="hero-actions">
+                        <a href="#registration" class="cta-button">Записатись на тренування</a>
+                        <a href="#services" class="cta-button secondary">Напрямки роботи</a>
+                    </div>
+                </div>
             </div>
         </section>
 
@@ -180,24 +186,24 @@
                 <h2>Філософія тренувань</h2>
                 <div class="philosophy-grid">
                     <div class="phil-card">
-                        <div class="icon"><img loading="lazy" src="icons/brain-lightning.svg" alt="Розумна сила" width="40" height="40"></div>
+                        <div class="icon"><img loading="lazy" src="icons/brain-lightning.svg" alt="Розумна сила" width="22" height="22"></div>
                         <h3>Розумна сила</h3>
                         <p>Вага на штанзі не має значення, якщо вона руйнує суглоби. Техніка — це спосіб зберегти здоров'я на десятиліття.</p>
                     </div>
                     <div class="phil-card">
-                        <div class="icon"><img loading="lazy" src="icons/dumbbell-ray.svg" alt="Атлетизм" width="40" height="40"></div>
+                        <div class="icon"><img loading="lazy" src="icons/dumbbell-ray.svg" alt="Атлетизм" width="22" height="22"></div>
                         <h3>Атлетизм</h3>
                         <p>Тіло має бути корисним. Вправи на тренажерах, робота з вільними вагами, тренування ударної техніки, заняття з гирями, тренування з вагою власного тіла — все це створює універсального атлета.</p>
                     </div>
                     <div class="phil-card">
-                        <div class="icon"><img loading="lazy" src="icons/fitness-time.svg" alt="Життя — марафон" width="40" height="40"></div>
-                        <h3>Життя марафон</h3>
+                        <div class="icon"><img loading="lazy" src="icons/fitness-time.svg" alt="Життя — марафон" width="22" height="22"></div>
+                        <h3>Життя — марафон</h3>
                         <p>Немає сенсу вигорати за місяць. Потрібно знайти свій темп, усвідомлено харчуватися та вчасно відновлюватися.</p>
                     </div>
                     <div class="phil-card">
-                        <div class="icon"><img loading="lazy" src="icons/first-laurel.svg" alt="Дисципліна" width="40" height="40"></div>
+                        <div class="icon"><img loading="lazy" src="icons/first-laurel.svg" alt="Дисципліна" width="22" height="22"></div>
                         <h3>Дисципліна</h3>
-                        <p>Силові комплекси та кардіо тренування - це не про м'язи, а про характер, вміння терпіти та контролювати дихання.</p>
+                        <p>Силові комплекси та кардіо тренування — це не про м'язи, а про характер, вміння терпіти та контролювати дихання.</p>
                     </div>
                 </div>
             </div>
@@ -293,15 +299,15 @@
                 </div>
                 
                 <!-- Load More Button -->
-                <div class="load-more-container" style="text-align: center; margin-top: 30px;">
+                <div class="load-more-container">
                     <button id="load-more-videos" class="cta-button secondary" style="display: none;">
                         Показати ще
                     </button>
                 </div>
                 
-                <p style="margin-top: 30px; text-align: center;">
+                <p class="videos-youtube-cta">
                     <a href="https://www.youtube.com/@tviy_trener" target="_blank" rel="noopener" class="cta-button secondary">
-                        <i class="fab fa-youtube"></i> Більше на YouTube
+                        <i class="fab fa-youtube" aria-hidden="true"></i> Більше на YouTube
                     </a>
                 </p>
             </div>
@@ -391,6 +397,8 @@
                             <select id="goal" name="goal" required aria-required="true">
                                 <option value="weight_loss">Схуднення</option>
                                 <option value="muscle_gain">Набір маси</option>
+                                <option value="kettlebell">Тренування з гирями</option>
+                                <option value="functional">Функціонал та силова витривалість</option>
                                 <option value="boxing">Бокс / Самооборона</option>
                                 <option value="gpp">Загальна фізична підготовка</option>
                             </select>
@@ -417,23 +425,25 @@
                 <div class="contact-info">
                     <p><strong>Адреса:</strong> м. Львів, Левандівка (кінцева), old school локація</p>
                     <p><strong>Телефон:</strong> <a href="tel:+380505992910">+380 50 599 29 10</a></p>
-                    <p style="margin-top: 25px;" class="social-icons">
-                        <a href="https://www.tiktok.com/@tviy_trener" target="_blank" rel="noopener" title="TikTok"><i class="fab fa-tiktok"></i></a>
-                        <a href="https://www.youtube.com/@tviy_trener" target="_blank" rel="noopener" title="YouTube"><i class="fab fa-youtube"></i></a>
+                    <p class="social-icons">
+                        <a href="https://www.tiktok.com/@tviy_trener" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok"><i class="fab fa-tiktok" aria-hidden="true"></i></a>
+                        <a href="https://www.youtube.com/@tviy_trener" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
                     </p>
                 </div>
             </div>
         </section>
     </main>
 
-    <!-- Lightbox Modal for Gallery -->
-    <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Зображення">
-        <span class="close-lightbox" aria-label="Закрити">&times;</span>
-        <img loading="lazy" class="lightbox-content" id="lightbox-img" alt="">
-    </div>
+    <!-- Native Lightbox Dialog for Gallery -->
+    <dialog id="lightbox" class="lightbox" aria-label="Перегляд зображення">
+        <div class="lightbox-frame">
+            <button type="button" class="close-lightbox" aria-label="Закрити">&times;</button>
+            <img loading="lazy" class="lightbox-content" id="lightbox-img" alt="">
+        </div>
+    </dialog>
 
     <footer>
-        <p>&copy; 2026 Ілля Поліщук. Проєкт "Твій Тренер".</p>
+        <p>&copy; 2026 Ілля Поліщук. Проєкт «Твій Тренер».</p>
     </footer>
 
     <!-- Main App Script -->
@@ -486,15 +496,15 @@
                 if (lastSentTime && (Date.now() - parseInt(lastSentTime) < blockDuration)) {
                     if (sentCount >= 3) {
                         const minutesLeft = Math.ceil((blockDuration - (Date.now() - parseInt(lastSentTime))) / 60000);
-                        status.style.color = 'red';
-                        status.innerText = `Помилка: Ви перевищили ліміт відправок. Спробуйте знову через ${minutesLeft} хв. або зателефонуйте.`;
+                        status.style.color = 'var(--negative)';
+                        status.innerText = `Помилка: ви перевищили ліміт відправок. Спробуйте знову через ${minutesLeft} хв або зателефонуйте.`;
                         return;
                     }
                 }
 
                 if (!phoneRegex.test(phoneValue)) {
-                    status.style.color = 'red';
-                    status.innerText = 'Помилка: Будь ласка, введіть повний номер (+38 (0XX) XXX-XX-XX)';
+                    status.style.color = 'var(--negative)';
+                    status.innerText = 'Помилка: введіть повний номер (+38 (0XX) XXX-XX-XX)';
                     phoneInput.focus();
                     return;
                 }
@@ -519,8 +529,8 @@
                     });
                     const result = await response.json();
                     if (result.success) {
-                        status.style.color = 'green';
-                        status.innerText = 'Заявку прийнято! Ілля зв\'яжеться з вами найближчим часом.';
+                        status.style.color = 'var(--positive)';
+                        status.innerText = 'Заявку прийнято. Ілля зв\'яжеться з вами найближчим часом.';
                         form.reset();
 
                         // Update LocalStorage Rate Limit
@@ -529,39 +539,42 @@
                         localStorage.setItem('form_sent_count', currentSentCount.toString());
                         localStorage.setItem('form_sent_time', now.toString());
                     } else {
-                        status.style.color = 'red';
+                        status.style.color = 'var(--negative)';
                         status.innerText = result.error || 'Помилка відправки. Спробуйте пізніше або зателефонуйте.';
                     }
                 } catch (err) {
-                    status.style.color = 'red';
+                    status.style.color = 'var(--negative)';
                     status.innerText = 'Помилка з\'єднання. Спробуйте пізніше або зателефонуйте.';
                 }
             });
         }
 
-        // Lightbox for gallery
+        // Native <dialog> Lightbox for gallery & diploma
         const lightbox = document.getElementById('lightbox');
         const lightboxImg = document.getElementById('lightbox-img');
         const closeBtn = document.querySelector('.close-lightbox');
 
         document.querySelectorAll('.gallery-item img, .zoomable-img').forEach(img => {
             img.addEventListener('click', () => {
-                lightbox.style.display = 'block';
+                if (!lightbox || !lightboxImg) return;
                 lightboxImg.src = img.src;
                 lightboxImg.alt = img.alt || '';
+                if (typeof lightbox.showModal === 'function') {
+                    lightbox.showModal();
+                } else {
+                    lightbox.setAttribute('open', '');
+                }
             });
         });
 
-        if (closeBtn) {
-            closeBtn.addEventListener('click', () => {
-                lightbox.style.display = 'none';
-            });
+        if (closeBtn && lightbox) {
+            closeBtn.addEventListener('click', () => lightbox.close());
         }
 
         if (lightbox) {
             lightbox.addEventListener('click', (e) => {
                 if (e.target === lightbox) {
-                    lightbox.style.display = 'none';
+                    lightbox.close();
                 }
             });
         }
