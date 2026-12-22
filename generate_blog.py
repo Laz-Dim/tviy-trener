@@ -14,7 +14,7 @@ TEMPLATE_FILE = BASE_DIR / "blog-template.html"
 POSTS_FILE = BASE_DIR / "blog_posts.json"
 SITEMAP_FILE = BASE_DIR / "sitemap.xml"
 ROBOTS_FILE = BASE_DIR / "robots.txt"
-MAIN_DOMAIN = "https://tviy-trener.com"
+MAIN_DOMAIN = "https://www.tviy-trener.com"
 
 # Regex patterns (can't use backslashes in f-string expressions)
 NUMBERED_LIST_PATTERN = re.compile(r'^\d+\. ')

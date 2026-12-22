@@ -187,7 +187,7 @@ nav {
     background:
         linear-gradient(90deg, rgba(18, 17, 15, 0.94) 0%, rgba(18, 17, 15, 0.82) 45%, rgba(18, 17, 15, 0.35) 100%),
         linear-gradient(to top, var(--bg-dark) 0%, transparent 24%),
-        url('img_new/illya_01.jpg');
+        url('img_new/illya_01.webp');
     background-size: cover;
     background-position: 68% center;
     border-bottom: 1px solid var(--border);
@@ -1273,7 +1273,7 @@ footer p {
         padding: 120px 0 48px;
         background:
             linear-gradient(to top, var(--bg-dark) 12%, rgba(18, 17, 15, 0.78) 55%, rgba(18, 17, 15, 0.35) 100%),
-            url('img_new/illya_01.jpg');
+            url('img_new/illya_01.webp');
         background-size: cover;
         background-position: center 20%;
     }

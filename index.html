@@ -3,79 +3,126 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Ілля Поліщук — професійний персональний тренер у Львові з 20-річним досвідом. Спеціалізується на схудненні, наборі маси, боксі та ЗФП.">
-    <meta property="og:title" content="Ілля Поліщук — Твій Тренер у Львові">
-    <meta property="og:description" content="Твоє тіло — це твоя відповідальність. Почни тренування сьогодні з професіоналом.">
-    <meta property="og:image" content="https://tviy-trener.com/img_new/illya_01.jpg">
-    <meta property="og:type" content="website">
+    <meta name="description" content="Ілля Поліщук — професійний персональний тренер у Львові з 20-річним досвідом. Силовий тренінг, гирі, функціонал та силова витривалість, бокс, схуднення, набір маси та ЗФП.">
+    <meta name="author" content="Ілля Поліщук">
+    <meta name="theme-color" content="#12110f">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <title>Ілля Поліщук — Твій Тренер у Львові</title>
-    <link rel="canonical" href="https://tviy-trener.com/">
+    <link rel="canonical" href="https://www.tviy-trener.com/">
+    <link rel="describedby" type="text/markdown" href="/llms.txt">
+    <link rel="ard" type="application/json" href="/.well-known/ard.json">
+    <link rel="preload" as="image" href="img_new/illya_01.webp" fetchpriority="high">
+    <meta property="og:locale" content="uk_UA">
+    <meta property="og:site_name" content="Твій Тренер">
+    <meta property="og:url" content="https://www.tviy-trener.com/">
+    <meta property="og:title" content="Ілля Поліщук — Твій Тренер у Львові">
+    <meta property="og:description" content="Персональний тренер у Львові (Левандівка): силовий тренінг, гирі, функціонал, бокс, схуднення, набір маси та ЗФП.">
+    <meta property="og:image" content="https://www.tviy-trener.com/img_new/illya_01.jpg">
+    <meta property="og:image:alt" content="Ілля Поліщук, персональний тренер у Львові">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Ілля Поліщук — Твій Тренер у Львові">
+    <meta name="twitter:description" content="Персональні тренування у Львові: силовий тренінг, гирі, функціонал, бокс і ЗФП.">
+    <meta name="twitter:image" content="https://www.tviy-trener.com/img_new/illya_01.jpg">
+    <meta name="twitter:image:alt" content="Ілля Поліщук, персональний тренер у Львові">
     <link rel="icon" type="image/jpeg" href="img_new/logo.jpg">
+    <link rel="apple-touch-icon" href="img_new/logo.jpg">
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="analytics.js" defer></script>
+    <script src="footer.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap"></noscript>
     
-    <!-- Schema.org Person -->
+    <!-- Schema.org @graph (WebSite + Person + SportsActivityLocation) -->
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Ілля Поліщук",
-        "url": "https://tviy-trener.com/",
-        "image": "https://tviy-trener.com/img_new/illya_01.jpg",
-        "jobTitle": "Персональний тренер",
-        "worksFor": {
-            "@type": "Organization",
-            "name": "Твій Тренер"
-        },
-        "sameAs": [
-            "https://www.youtube.com/@tviy_trener",
-            "https://www.tiktok.com/@tviy_trener"
-        ],
-        "knowsAbout": [
-            "Персональні тренування",
-            "Схуднення",
-            "Набір маси",
-            "Бокс",
-            "Загальна фізична підготовка",
-            "Харчування",
-            "Тренування з гирями",
-            "Тренування функціоналу та силової витривалості"
-        ],
-        "address": {
-            "@type": "PostalAddress",
-            "addressLocality": "Львів",
-            "addressCountry": "UA"
-        }
-    }
-    </script>
-    
-    <!-- Schema.org SportsActivityLocation -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "SportsActivityLocation",
-        "name": "Твій Тренер — Особистий кабінет",
-        "url": "https://tviy-trener.com/",
-        "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "Левандівка (кінцева)",
-            "addressLocality": "Львів",
-            "addressCountry": "UA"
-        },
-        "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": "49.8397",
-            "longitude": "24.0297"
-        },
-        "openingHoursSpecification": [
+        "@graph": [
             {
-                "@type": "OpeningHoursSpecification",
-                "dayOfWeek": ["Monday", "Wednesday", "Friday"],
-                "opens": "17:00",
-                "closes": "22:00"
+                "@type": "WebSite",
+                "@id": "https://www.tviy-trener.com/#website",
+                "url": "https://www.tviy-trener.com/",
+                "name": "Твій Тренер",
+                "inLanguage": "uk-UA",
+                "publisher": {
+                    "@id": "https://www.tviy-trener.com/#person"
+                }
+            },
+            {
+                "@type": "Person",
+                "@id": "https://www.tviy-trener.com/#person",
+                "name": "Ілля Поліщук",
+                "url": "https://www.tviy-trener.com/",
+                "image": "https://www.tviy-trener.com/img_new/illya_01.jpg",
+                "jobTitle": "Персональний тренер",
+                "description": "Персональний тренер у Львові з 20-річним досвідом та ступенем магістра за спеціальністю «Фізична культура і спорт».",
+                "worksFor": {
+                    "@id": "https://www.tviy-trener.com/#location"
+                },
+                "sameAs": [
+                    "https://www.youtube.com/@tviy_trener",
+                    "https://www.tiktok.com/@tviy_trener"
+                ],
+                "knowsAbout": [
+                    "Персональні тренування",
+                    "Схуднення",
+                    "Набір маси",
+                    "Бокс",
+                    "Загальна фізична підготовка",
+                    "Харчування",
+                    "Тренування з гирями",
+                    "Тренування функціоналу та силової витривалості"
+                ],
+                "address": {
+                    "@type": "PostalAddress",
+                    "addressLocality": "Львів",
+                    "addressCountry": "UA"
+                }
+            },
+            {
+                "@type": "SportsActivityLocation",
+                "@id": "https://www.tviy-trener.com/#location",
+                "name": "Твій Тренер — персональні тренування у Львові",
+                "url": "https://www.tviy-trener.com/",
+                "image": "https://www.tviy-trener.com/img_new/illya_01.jpg",
+                "description": "Очні персональні тренування у Львові (Левандівка): силовий тренінг, гирі, функціонал та силова витривалість, бокс, ЗФП та підбір харчування.",
+                "telephone": "+380505992910",
+                "priceRange": "₴₴",
+                "address": {
+                    "@type": "PostalAddress",
+                    "streetAddress": "Левандівка (кінцева)",
+                    "addressLocality": "Львів",
+                    "addressRegion": "Львівська область",
+                    "addressCountry": "UA"
+                },
+                "geo": {
+                    "@type": "GeoCoordinates",
+                    "latitude": "49.8397",
+                    "longitude": "24.0297"
+                },
+                "contactPoint": {
+                    "@type": "ContactPoint",
+                    "telephone": "+380505992910",
+                    "contactType": "customer service",
+                    "areaServed": {
+                        "@type": "City",
+                        "name": "Львів"
+                    },
+                    "availableLanguage": "Ukrainian"
+                },
+                "openingHoursSpecification": [
+                    {
+                        "@type": "OpeningHoursSpecification",
+                        "dayOfWeek": ["Monday", "Wednesday", "Friday"],
+                        "opens": "17:00",
+                        "closes": "22:00"
+                    }
+                ],
+                "employee": {
+                    "@id": "https://www.tviy-trener.com/#person"
+                }
             }
         ]
     }
@@ -150,8 +197,8 @@
     <header>
         <nav>
             <a href="index.html" class="logo">ТВІЙ<span>ТРЕНЕР</span></a>
-            <button type="button" class="menu-toggle" id="mobile-menu" aria-label="Відкрити меню">
-                <i class="fas fa-bars" aria-hidden="true"></i>
+            <button type="button" class="menu-toggle" id="mobile-menu" aria-label="Відкрити меню" aria-expanded="false">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
             </button>
             <ul class="nav-list">
                 <li><a href="#about">Філософія</a></li>
@@ -217,7 +264,7 @@
                         <p>Ступінь магістра за спеціальністю фізична культура і спорт. Постійно вдосконалюю свої знання, щоб надавати клієнтам найактуальнішу та найбезпечнішу методику тренувань.</p>
                     </div>
                     <div class="diploma-preview">
-                        <img loading="lazy" src="img_new/diplom_watermark.jpg" alt="Диплом тренера" class="zoomable-img">
+                        <img loading="lazy" src="img_new/diplom_watermark_preview.webp" data-full="img_new/diplom_watermark.jpg" width="900" height="636" alt="Диплом тренера" class="zoomable-img">
                     </div>
                 </div>
             </div>
@@ -268,14 +315,14 @@
             <div class="container">
                 <h2>Атмосфера залу</h2>
                 <div class="gallery-grid">
-                    <div class="gallery-item"><img loading="lazy" src="img_new/boxing_01.jpg" alt="Бокс"></div>
-                    <div class="gallery-item"><img loading="lazy" src="img_new/gym_01.jpg" alt="Тренування 1"></div>
-                    <div class="gallery-item"><img loading="lazy" src="img_new/gym_06.jpg" alt="Тренування 2"></div>
-                    <div class="gallery-item"><img loading="lazy" src="img_new/gym_07.jpg" alt="Тренування 3"></div>
-                    <div class="gallery-item"><img loading="lazy" src="img_new/illya_03.jpg" alt="Тренер 1"></div>
-                    <div class="gallery-item"><img loading="lazy" src="img_new/illya_07.jpg" alt="Тренер 2"></div>
-                    <div class="gallery-item"><img loading="lazy" src="img_new/illya_04.jpg" alt="Тренер 3"></div>
-                    <div class="gallery-item"><img loading="lazy" src="img_new/illya_05.jpg" alt="Тренер 4"></div>
+                    <div class="gallery-item"><img loading="lazy" src="img_new/boxing_01.webp" alt="Бокс"></div>
+                    <div class="gallery-item"><img loading="lazy" src="img_new/gym_01.webp" alt="Тренування 1"></div>
+                    <div class="gallery-item"><img loading="lazy" src="img_new/gym_06.webp" alt="Тренування 2"></div>
+                    <div class="gallery-item"><img loading="lazy" src="img_new/gym_07.webp" alt="Тренування 3"></div>
+                    <div class="gallery-item"><img loading="lazy" src="img_new/illya_03.webp" alt="Тренер 1"></div>
+                    <div class="gallery-item"><img loading="lazy" src="img_new/illya_07.webp" alt="Тренер 2"></div>
+                    <div class="gallery-item"><img loading="lazy" src="img_new/illya_04.webp" alt="Тренер 3"></div>
+                    <div class="gallery-item"><img loading="lazy" src="img_new/illya_05.webp" alt="Тренер 4"></div>
                 </div>
             </div>
         </section>
@@ -307,7 +354,7 @@
                 
                 <p class="videos-youtube-cta">
                     <a href="https://www.youtube.com/@tviy_trener" target="_blank" rel="noopener" class="cta-button secondary">
-                        <i class="fab fa-youtube" aria-hidden="true"></i> Більше на YouTube
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1c.5-1.9.5-5.8.5-5.8s0-3.9-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg> Більше на YouTube
                     </a>
                 </p>
             </div>
@@ -426,8 +473,8 @@
                     <p><strong>Адреса:</strong> м. Львів, Левандівка (кінцева), old school локація</p>
                     <p><strong>Телефон:</strong> <a href="tel:+380505992910">+380 50 599 29 10</a></p>
                     <p class="social-icons">
-                        <a href="https://www.tiktok.com/@tviy_trener" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok"><i class="fab fa-tiktok" aria-hidden="true"></i></a>
-                        <a href="https://www.youtube.com/@tviy_trener" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+                        <a href="https://www.tiktok.com/@tviy_trener" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg></a>
+                        <a href="https://www.youtube.com/@tviy_trener" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1c.5-1.9.5-5.8.5-5.8s0-3.9-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg></a>
                     </p>
                 </div>
             </div>
@@ -443,11 +490,11 @@
     </dialog>
 
     <footer>
-        <p>&copy; 2026 Ілля Поліщук. Проєкт «Твій Тренер».</p>
+        <p>&copy; <span data-current-year>2026</span> Ілля Поліщук. Проєкт «Твій Тренер».</p>
     </footer>
 
     <!-- Main App Script -->
-    <script src="app.js"></script>
+    <script src="app.js" defer></script>
     
     <!-- Inline scripts for form and lightbox (keep simple) -->
     <script>
@@ -557,7 +604,7 @@
         document.querySelectorAll('.gallery-item img, .zoomable-img').forEach(img => {
             img.addEventListener('click', () => {
                 if (!lightbox || !lightboxImg) return;
-                lightboxImg.src = img.src;
+                lightboxImg.src = img.dataset.full || img.src;
                 lightboxImg.alt = img.alt || '';
                 if (typeof lightbox.showModal === 'function') {
                     lightbox.showModal();

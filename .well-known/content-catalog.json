@@ -1,0 +1,44 @@
+{
+  "version": "1.0",
+  "publisher": {
+    "name": "Твій Тренер — Ілля Поліщук",
+    "url": "https://www.tviy-trener.com/"
+  },
+  "resources": [
+    {
+      "url": "https://www.tviy-trener.com/",
+      "title": "Ілля Поліщук — Твій Тренер у Львові",
+      "description": "Персональний тренер у Львові (Левандівка) з 20-річним досвідом: силовий тренінг, тренування з гирями, функціонал та силова витривалість, бокс, схуднення, набір маси, ЗФП та харчування.",
+      "language": "uk",
+      "type": "webpage"
+    },
+    {
+      "url": "https://www.tviy-trener.com/faq.html",
+      "title": "Часті питання (FAQ) — 24 відповіді про тренування",
+      "description": "Відповіді на 24 питання про графік (Пн, Ср, Пт 17:00–22:00), тривалість (60–120 хв), тренування з гирями, функціонал, бокс, харчування, вік і відновлення.",
+      "language": "uk",
+      "type": "faq"
+    },
+    {
+      "url": "https://www.tviy-trener.com/llms.txt",
+      "title": "Опис сайту для AI-систем (llms.txt)",
+      "description": "Стисла структурована довідка про тренера, напрямки роботи, графік та матеріали сайту у форматі Markdown.",
+      "language": "uk",
+      "type": "documentation"
+    },
+    {
+      "url": "https://www.tviy-trener.com/blog-chim-korisne-plavannya-ta-voda-vcilomu.html",
+      "title": "Чим корисне плавання та вода вцілому?",
+      "description": "Користь плавання для відновлення, серцево-судинної системи, суглобів та естетики тіла.",
+      "language": "uk",
+      "type": "article"
+    },
+    {
+      "url": "https://www.tviy-trener.com/blog-klassika-chi-kruzhka-tehnika-bokovogo-udaru.html",
+      "title": "Класика чи кружка? Техніка бокового удару",
+      "description": "Порівняння двох технік бокового удару в боксі: плюси, мінуси та застосування.",
+      "language": "uk",
+      "type": "article"
+    }
+  ]
+}
