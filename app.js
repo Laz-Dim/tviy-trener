@@ -114,9 +114,9 @@ function createVideoCard(video, index) {
     card.dataset.type = video.type || 'video';
     
     const videoId = video.id;
-    const embedUrl = `https://www.youtube.com/embed/${videoId}`;
+    const embedUrl = `https://www.youtube-nocookie.com/embed/${videoId}`;
     const watchUrl = video.url || `https://www.youtube.com/watch?v=${videoId}`;
-    const thumbnail = video.thumbnail || `https://img.youtube.com/vi/${videoId}/mqdefault.jpg`;
+    const thumbnail = video.thumbnail || `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`;
     const title = video.title || 'Без назви';
     const publishedAt = video.published_at ? new Date(video.published_at).toLocaleDateString('uk-UA') : '';
     const isShort = video.type === 'short';
@@ -131,26 +131,37 @@ function createVideoCard(video, index) {
         <meta itemprop="interactionStatistic" content="${video.view_count || 0}">
         
         <div class="video-wrapper">
-            <iframe 
-                loading="lazy" 
-                width="100%" 
-                height="250" 
-                src="${embedUrl}" 
-                frameborder="0" 
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-                allowfullscreen
-                title="${escapeHtml(title)}"
-            ></iframe>
+            <button type="button" class="video-facade" aria-label="Відтворити відео: ${escapeHtml(title)}">
+                <img src="${escapeHtml(thumbnail)}" alt="${escapeHtml(title)}" loading="lazy" decoding="async" width="480" height="270">
+                <span class="video-play-btn" aria-hidden="true">
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                </span>
+            </button>
             ${isShort ? '<span class="video-type-badge short">Shorts</span>' : ''}
         </div>
         <div class="video-info">
-            <h4 itemprop="name">${escapeHtml(title)}</h4>
+            <h3 itemprop="name">${escapeHtml(title)}</h3>
             ${publishedAt ? `<time class="video-date" datetime="${video.published_at}">${publishedAt}</time>` : ''}
             <a href="${watchUrl}" target="_blank" rel="noopener" class="video-link">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1c.5-1.9.5-5.8.5-5.8s0-3.9-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg> Дивитись на YouTube
             </a>
         </div>
     `;
+
+    const facadeBtn = card.querySelector('.video-facade');
+    if (facadeBtn) {
+        facadeBtn.addEventListener('click', () => {
+            const wrapper = card.querySelector('.video-wrapper');
+            if (!wrapper) return;
+            const iframe = document.createElement('iframe');
+            iframe.src = `${embedUrl}?autoplay=1&rel=0`;
+            iframe.title = title;
+            iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+            iframe.allowFullscreen = true;
+            iframe.loading = 'eager';
+            wrapper.replaceChildren(iframe);
+        });
+    }
     
     return card;
 }
